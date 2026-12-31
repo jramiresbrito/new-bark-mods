@@ -1,6 +1,6 @@
 # New Bark Town Mods
 
-The site at <https://jramiresbrito.github.io> that lists my Gen1Recomp mods.
+The site at <https://mods.joaoramires.xyz> that lists my Gen1Recomp mods.
 
 ## Adding a mod
 

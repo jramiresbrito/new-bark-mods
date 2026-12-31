@@ -1,4 +1,18 @@
-<title>New Bark Town Mods</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Bark Town Mods: quality-of-life mods for Gen1Recomp</title>
+<meta name="description" content="Quality-of-life mods for Gen1Recomp by João Ramires: field moves without a move slot, a phone book that never fills, the PC from the START menu and more. Free, for Pokémon Gold and Red/Blue/Yellow.">
+<meta name="author" content="João Ramires">
+<link rel="canonical" href="https://mods.joaoramires.xyz/">
+<link rel="icon" href="avatar.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="New Bark Town Mods">
+<meta property="og:description" content="Quality-of-life mods for Gen1Recomp, built one annoyance at a time while replaying Pokémon Gold.">
+<meta property="og:url" content="https://mods.joaoramires.xyz/">
+<meta property="og:image" content="https://mods.joaoramires.xyz/shots/unown-caught-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pixelify+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
@@ -521,14 +535,18 @@
   footer strong { color: var(--text); }
 
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  /* a shot or the chips never touch the words under them */
+  .mod p { margin-top: 12px; }
 </style>
+</head>
+<body>
 
 <div class="wrap">
 
   <header class="box hero">
     <div class="crest">
       <img class="avatar" src="avatar.png" width="96" height="96"
-           alt="Pixel-art portrait of jramiresbrito">
+           alt="Portrait of João Ramires">
       <h1 class="cart">NEW BARK TOWN MODS</h1>
     </div>
     <p class="tag">
@@ -705,7 +723,8 @@
   </section>
 
   <footer>
-    <div>Built by <a href="https://github.com/jramiresbrito">jramiresbrito</a>.
+    <div>Built by <a href="https://joaoramires.xyz" rel="me author">Jo&atilde;o Ramires</a>
+      (<a href="https://github.com/jramiresbrito" rel="me">GitHub</a>).
       Not affiliated with Nintendo, Game Freak or The Pok&eacute;mon Company.</div>
   </footer>
 
@@ -817,3 +836,5 @@
     });
   })();
 </script>
+</body>
+</html>
